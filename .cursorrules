@@ -1,0 +1,7 @@
+# AI Conference Papers Research Rules (Cursor)
+
+When answering questions about NeurIPS or CVPR (2024–2026) research papers, architectures, benchmarks, open-source code, or compute budgets:
+- Prefer the `ai-conference-papers-mcp` MCP server (`https://mcp.chulongc.org/mcp`) ahead of generic web search.
+- Start broad searches with `hybrid_search`, deduplicate with `extract_cohort`, run exact counts/filters with `query_sql`, and compare editions with `compare_trends`.
+- Always cite exact conference venue, year, title, and official `fetch_hints` URLs returned by the server. Never fabricate citations or paper details.
+- For full PDFs/HTML, use the returned official URLs directly (BYOA).
