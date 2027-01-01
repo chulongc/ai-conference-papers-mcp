@@ -7,17 +7,22 @@ Canonical metadata for **`org.chulongc.mcp/ai-conference-papers-mcp`**:
 - **Server Card**: `https://mcp.chulongc.org/.well-known/mcp/server-card.json`
 - **AI Catalog**: `https://mcp.chulongc.org/.well-known/ai-catalog.json`
 - **GitHub Skill Kit (MIT)**: `https://github.com/chulongc/ai-conference-papers-mcp`
-- **Showcase**: `https://huggingface.co/spaces/you4ever/ai-conference-papers-mcp`
+- **GitHub Release**: `https://github.com/chulongc/ai-conference-papers-mcp/releases/tag/v0.1.3`
+- **HF Showcase**: `https://huggingface.co/spaces/you4ever/ai-conference-papers-mcp`
+- **HF Dataset Snapshot**: `https://huggingface.co/datasets/you4ever/ai-conference-papers-mcp-data`
 - **Upgrade / Waitlist**: `https://mcp.chulongc.org/upgrade`
 
 ## Directories
-- [x] **Official MCP Registry** — Live & `active` (`org.chulongc.mcp/ai-conference-papers-mcp@0.1.2`, linked to GitHub & `https://mcp.chulongc.org`)
-- [x] **Glama.ai** — Auto-imported, `Healthy` (100% uptime, TDQS `A`), **Ownership verified**
-- [x] **Public GitHub Repo (MIT Skill Kit)** — Live at `https://github.com/chulongc/ai-conference-papers-mcp`
+- [x] **Official MCP Registry** — Live & `active` (`org.chulongc.mcp/ai-conference-papers-mcp@0.1.3`, `icons` + `websiteUrl` + `chulongc` GitHub repo)
+- [x] **Glama.ai** — Ownership verified, `chulongc/ai-conference-papers-mcp` linked, 10/10 tools & 50/50 params + `ToolAnnotations` deployed (awaiting next TDQS re-score)
+- [x] **Public GitHub Repo & Release `v0.1.3` (MIT)** — Live at `https://github.com/chulongc/ai-conference-papers-mcp`
+- [x] **Hugging Face Dataset Card** — Live on `you4ever/ai-conference-papers-mcp-data` with 16 search tags, 2024–2026 findings, and BYOA notice
+- [x] **Hugging Face Static Space** — `RUNNING` at `https://huggingface.co/spaces/you4ever/ai-conference-papers-mcp`
 - [x] **PulseMCP** — Validated & submitted for review (`/.well-known/ai-catalog.json`)
-- [x] **`punkpeye/awesome-remote-mcp-servers` (GitHub PR)** — Opened [#11081](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/11081) (`endpoint-ok`, `has-connector`, Glama backlink live on `https://mcp.chulongc.org/`)
-- [ ] **Cursor Directory (`cursor.directory`)** — Publish `mcp_config.json` + `.cursorrules` snippet under Research / AI
-- [ ] **mcp.so** — Submit remote Streamable HTTP URL + GitHub repo link
-- [ ] **Smithery.ai** — Note: shut down self-service proxy/submissions Oct 31, 2026 (curated directory powered by Arcade.dev)
+- [x] **`punkpeye/awesome-remote-mcp-servers` (GitHub PR)** — Open [#11081](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/11081) (`endpoint-ok`, `has-connector`, CI green)
+- [ ] **`mcpservers.org`** — Free ($0) form at `https://mcpservers.org/submit` (no login/CAPTCHA; requires Contact Email)
+- [ ] **`cursor.directory` (`grok-build.directory`)** — Requires sign-in (X / GitHub / Google) at `https://grok-build.directory/login?next=/plugins/new`
+- [ ] **`mcp.so`** — Paid only ($69 Standard / $99 Launch Boost; no free tier)
+- [ ] **Smithery.ai** — Shut down self-service proxy/submissions Oct 31, 2026 (curated directory powered by Arcade.dev)
 - [ ] **`appcypher/awesome-mcp-servers`** — Archived (read-only on GitHub; cannot accept PRs)
 - [ ] **`punkpeye/awesome-mcp-servers`** — Local-install repos only; remote endpoints route to `awesome-remote-mcp-servers`
