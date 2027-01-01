@@ -7,15 +7,15 @@ Canonical metadata for **`org.chulongc.mcp/ai-conference-papers-mcp`**:
 - **Server Card**: `https://mcp.chulongc.org/.well-known/mcp/server-card.json`
 - **AI Catalog**: `https://mcp.chulongc.org/.well-known/ai-catalog.json`
 - **GitHub Skill Kit (MIT)**: `https://github.com/chulongc/ai-conference-papers-mcp`
-- **GitHub Release**: `https://github.com/chulongc/ai-conference-papers-mcp/releases/tag/v0.1.3`
+- **GitHub Release**: `https://github.com/chulongc/ai-conference-papers-mcp/releases/tag/v0.1.4`
 - **HF Showcase**: `https://huggingface.co/spaces/chulongc/ai-conference-papers-mcp`
 - **HF Dataset Snapshot**: `https://huggingface.co/datasets/chulongc/ai-conference-papers-mcp-data`
 - **Upgrade / Waitlist**: `https://mcp.chulongc.org/upgrade`
 
 ## Directories
-- [x] **Official MCP Registry** — Live & `active` (`org.chulongc.mcp/ai-conference-papers-mcp@0.1.3`, `icons` + `websiteUrl` + `chulongc` GitHub repo)
-- [x] **Glama.ai** — Ownership verified, `chulongc/ai-conference-papers-mcp` linked, 10/10 tools & 50/50 params + `ToolAnnotations` deployed (awaiting next TDQS re-score)
-- [x] **Public GitHub Repo & Release `v0.1.3` (MIT)** — Live at `https://github.com/chulongc/ai-conference-papers-mcp`
+- [x] **Official MCP Registry** — Live & `active` (`org.chulongc.mcp/ai-conference-papers-mcp@0.1.4`, `icons` + `websiteUrl` + `chulongc` GitHub repo)
+- [x] **Glama.ai** — Ownership verified, `chulongc/ai-conference-papers-mcp` linked, `TDQS A · 4.4/5.0`, `100.0%` uptime (upgraded to 11 active public tools incl. `list_venues` & `find_similar_papers`; `list_dossiers` hidden publicly)
+- [x] **Public GitHub Repo & Release `v0.1.4` (MIT)** — Live at `https://github.com/chulongc/ai-conference-papers-mcp`
 - [x] **Hugging Face Dataset Card** — Live on `chulongc/ai-conference-papers-mcp-data` with 16 search tags, 2024–2026 findings, and BYOA notice
 - [x] **Hugging Face Static Space** — `RUNNING` at `https://huggingface.co/spaces/chulongc/ai-conference-papers-mcp`
 - [x] **PulseMCP** — Validated & submitted for review (`/.well-known/ai-catalog.json`)
