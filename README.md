@@ -11,8 +11,8 @@ Zero-auth **Streamable HTTP** MCP server and MIT-licensed Agent Research Skill K
 - **Schema & Agent Routing Guide**: [mcp.chulongc.org/llms.txt](https://mcp.chulongc.org/llms.txt)
 - **Coverage**: **56,113** official events · **39,667** full-text indexed papers · **39,667** structured Paper Cards · **2,016,847** hybrid Vector + BM25 chunks
 - **Official Registry ID**: `org.chulongc.mcp/ai-conference-papers-mcp`
-- **Public Dataset Snapshot**: [you4ever/ai-conference-papers-mcp-data](https://huggingface.co/datasets/you4ever/ai-conference-papers-mcp-data)
-- **Hugging Face Showcase**: [you4ever/ai-conference-papers-mcp](https://huggingface.co/spaces/you4ever/ai-conference-papers-mcp)
+- **Public Dataset Snapshot**: [chulongc/ai-conference-papers-mcp-data](https://huggingface.co/datasets/chulongc/ai-conference-papers-mcp-data)
+- **Hugging Face Showcase**: [chulongc/ai-conference-papers-mcp](https://huggingface.co/spaces/chulongc/ai-conference-papers-mcp)
 
 ---
 
