@@ -80,16 +80,19 @@ What actually shifted across 6 official editions of **NeurIPS & CVPR (2024–202
 
 ---
 
-## 10 MCP Tools & Recommended Routing
+## 11 MCP Tools & Recommended Routing
 
 | Step | Tool(s) | Purpose |
 | --- | --- | --- |
+| 0. Scope Discovery | `list_venues` | Enumerate indexed venues, years, tracks, categories, decisions & Paper Card counts (cached) |
 | 1. Macro Trends | `get_trends`, `compare_trends` | 3-year architecture shifts, open-code velocity, and cross-year `Δpp` deltas |
 | 2. Exact Cohorts | `query_sql`, `extract_cohort` | Read-only SQL over `conf.events` and `rag.paper_cards` (filter by venue, year, GPU budget, open code) |
 | 3. Hybrid Search | `hybrid_search` | Dense vector + BM25 search across **2,016,847** section-anchored chunks |
-| 4. Paper Deep-Dive | `get_paper_dossier`, `read_section`, `extract_code_urls` | Structured Paper Card, targeted grounding snippets, GitHub/HF links, and official `fetch_hints` |
-| 5. Research Design | `innovation_engine` | Orthogonal ablation blueprints grounded in NeurIPS & CVPR papers |
-| 6. Dossier Catalog | `list_dossiers` | Browse compiled topic dossiers and snapshots |
+| 4. Related Work | `find_similar_papers` | Given a seed paper/event ID, return nearest NeurIPS & CVPR neighbors (`open_code_only`, `max_gpus`) |
+| 5. Paper Deep-Dive | `get_paper_dossier`, `read_section`, `extract_code_urls` | Structured Paper Card, targeted grounding snippets, GitHub/HF links, and official `fetch_hints` |
+| 6. Research Design | `innovation_engine` | Orthogonal ablation blueprints grounded in NeurIPS & CVPR papers |
+
+*(Self-hosted local instances also expose `list_dossiers` for local saved markdown blueprints; it is hidden on the public endpoint.)*
 
 See [mcp.chulongc.org/llms.txt](https://mcp.chulongc.org/llms.txt) for exact table schemas, canonical filter values, and ready-to-run SQL queries.
 
@@ -97,7 +100,7 @@ See [mcp.chulongc.org/llms.txt](https://mcp.chulongc.org/llms.txt) for exact tab
 
 ## Inspect & Test Online on Glama
 
-Browse all 10 tool definitions, check live uptime and quality scores, or run live test calls in your browser via the [Glama MCP connector listing](https://glama.ai/mcp/connectors/org.chulongc.mcp/ai-conference-papers-mcp) or [MCP Inspector](https://glama.ai/mcp/inspector).
+Browse all 11 tool definitions, check live uptime and quality scores, or run live test calls in your browser via the [Glama MCP connector listing](https://glama.ai/mcp/connectors/org.chulongc.mcp/ai-conference-papers-mcp) or [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 
